@@ -18,13 +18,29 @@
 
 ## Skills
 ### Languages
-<a href="https://www.oracle.com/java/" target="_blank" rel="noreferrer"><img src="https://api.iconify.design/la/java.svg" alt="Java" title="Java" width="36" height="36" /></a>
-<a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://api.iconify.design/simple-icons/python.svg" alt="Python" title="Python" width="36" height="36" /></a>
-<a href="https://www.rust-lang.org/" target="_blank" rel="noreferrer"><img src="https://api.iconify.design/simple-icons/rust.svg" alt="Rust" title="Rust" width="36" height="36" /></a>
+<a href="https://www.oracle.com/java/" target="_blank" rel="noopener noreferrer"><picture>
+    <source media="(prefers-color-scheme: dark)"
+            srcset="https://api.iconify.design/la/java.svg?color=%23e6edf3">
+    <img src="https://api.iconify.design/la/java.svg?color=%2324292f"
+         alt="Java" title="Java" width="36" height="36" /></picture></a>
+<a href="https://www.python.org/" target="_blank" rel="noopener noreferrer"><picture>
+    <source media="(prefers-color-scheme: dark)"
+            srcset="https://api.iconify.design/simple-icons/python.svg?color=%23e6edf3">
+    <img src="https://api.iconify.design/simple-icons/python.svg?color=%2324292f"
+         alt="Python" title="Python" width="36" height="36" /></picture></a>
+<a href="https://www.rust-lang.org/" target="_blank" rel="noopener noreferrer"><picture>
+    <source media="(prefers-color-scheme: dark)"
+            srcset="https://api.iconify.design/simple-icons/rust.svg?color=%23e6edf3">
+    <img src="https://api.iconify.design/simple-icons/rust.svg?color=%2324292f"
+         alt="Rust" title="Rust" width="36" height="36" /></picture></a>
 
 ### ???
 <a href="https://asm.ow2.io/" target="_blank" rel="noreferrer"><img src="https://asm.ow2.io/asm-logo.svg" alt="ASM" title="ASM" width="36" height="36" /></a>
-<a href="https://portswigger.net/burp" target="_blank" rel="noreferrer"><img src="https://api.iconify.design/thesvg/burp-suite.svg" alt="BurpSuite" title="BurpSuite" width="36" height="36" /></a>
+<a href="https://portswigger.net/burp" target="_blank" rel="noreferrer"><picture>
+    <source media="(prefers-color-scheme: dark)"
+            srcset="https://api.iconify.design/thesvg/burp-suite.svg?color=%23e6edf3">
+    <img src="https://api.iconify.design/thesvg/burp-suite.svg?color=%2324292f"
+         alt="Rust" title="Rust" width="36" height="36" /></picture></a>
 
 ### Misc
 棍母。
