@@ -1,7 +1,6 @@
 # Hi, I'm Autotto 👋
 
-棍母棍母棍母棍母.
-
+A Vibe Hacker.
 ## Stats
 
 [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Autotto&rank_icon=github&hide_title=true&show_icons=true&include_all_commits=true&theme=transparent)](https://github.com/Autotto)
@@ -14,7 +13,7 @@
 - [Hey! Don't Touch My Stuff!](https://gist.github.com/Autotto/5d04f19c7177de4aee348e8f256d2394#file-zh_meme-md)
 
 ## Projects
-棍母。
+[NanoForged](https://github.com/NanoForged) 项目致力于为Starsector引入来自Minecraft生态的现代开发体验。
 
 ## Skills
 ### Languages
@@ -42,11 +41,25 @@
     <img src="https://api.iconify.design/thesvg/burp-suite.svg?color=%2324292f"
          alt="Rust" title="Rust" width="36" height="36" /></picture></a>
 
-### Misc
-棍母。
-
-
-
 
 ## Achievement List
-棍母。
+<table>
+  <tr>
+    <td width="256"><img src="img/achievements/xss.png" alt="Alpha+1" width="256" height="256" /></td>
+    <td><strong>Alpha+1</strong></td>
+    <td>在Wikidot中发现一个XSS漏洞</td>
+    <td><a href="">阅读事件 ↗</a></td>
+  </tr>
+   <tr>
+    <td width="256"><img src="img/achievements/brbot.png" alt="Alpha+1" width="256" height="256" /></td>
+    <td><strong>Level -1</strong></td>
+    <td>意外侵入BR Bot</td>
+    <td><a href="event/brbot.md">阅读事件 ↗</a></td>
+  </tr>
+   <tr>
+    <td width="256"><img src="img/achievements/cracked.png" alt="Alpha+1" width="256" height="256" /></td>
+    <td><strong>Cracksector</strong></td>
+    <td>Crack Me？</td>
+    <td><a href="event/cracksector.md">阅读事件 ↗</a></td>
+  </tr>
+</table>
