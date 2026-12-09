@@ -20,21 +20,18 @@ write_in: 2026-12-09
 简单来说，这款游戏是一个风味4x的太空2d碰碰车大战，以及最重要的——它使用Java。  
 ### Ez CrackMe？
 
+一切的开始只是因为笔者想把游戏分享给朋友来[进行一些仇人陷害](https://warthunder.com/zh/game/about/)。  
+但很明显这款游戏存在一个[DRM](https://zh.wikipedia.org/wiki/%E6%95%B0%E5%AD%97%E7%89%88%E6%9D%83%E7%AE%A1%E7%90%86)。
+
 众所周知，对于[爪洼](https://zh.wikipedia.org/wiki/%E7%88%AA%E5%93%87%E5%B2%9B)编写的程序直接将整个[罐子](https://en.wikipedia.org/wiki/Jar)丢给[溜溜梅](https://en.wikipedia.org/wiki/LLM)即可一键开裂[^1]，因为[爪洼虚拟机比特代码](https://en.wikipedia.org/wiki/JVM_bytecode)是一种IR语言，而IR语言非常容易被还原。  
-
-但显而易见地，当时身处2k24的笔者无法使用最新最热的[生成式预训练变形金刚聊天6.1太阳](https://chatgpt.com/)或者[深度求索4.1版本闪光](https://deepseek.com/)来对这个[罐子](https://en.wikipedia.org/wiki/Jar)进行一个操操操。
-
+但很可惜，当时身处2k24的笔者无法使用最新最热的[生成式预训练变形金刚聊天6.1太阳](https://chatgpt.com/)或者[深度求索4.1版本闪光](https://deepseek.com/)来对这个[罐子](https://en.wikipedia.org/wiki/Jar)进行一个操操操。  
 <img src="../img/meme/ccb/caobudao.jpg" />
 
-但是在这里还请各位读者选择[相信](https://www.cloudflare.com/learning/security/glossary/what-is-zero-trust/)Alexander Mosolov先生的[软件工程水平](https://baike.baidu.com/item/%E8%8D%89%E5%8F%B0%E7%8F%AD%E5%AD%90/4713080)。
-
-<img width=256 src="../img/meme/willwin.jpg" />
-
-
+不过在这里还请各位读者选择[相信](https://www.cloudflare.com/learning/security/glossary/what-is-zero-trust/)Alexander Mosolov先生的[软件工程水平](https://baike.baidu.com/item/%E8%8D%89%E5%8F%B0%E7%8F%AD%E5%AD%90/4713080)。  
 因为笔者本人从神秘[开裂我](https://en.wikipedia.org/wiki/Crackme)网站下载下来的[无混sh1t c0de crackme](https://ctf-wiki.org/reverse/obfuscate/control-flow-flatten/)都比[A一串字母](https://www.anthropic.com/)先生对游戏[罐子](https://en.wikipedia.org/wiki/Jar)施加的[模糊](https://zh.wikipedia.org/%E4%BB%A3%E7%A0%81%E6%B7%B7%E6%B7%86)难以攻破TREE(3)倍。
 #### Obfsector
 
-显而易见地，我们的亚历山大莫索洛夫先生无法支付足够的[金圆券](https://en.wikipedia.org/wiki/United_States_dollar)以进行一个[泽里下类型大师](https://www.zelix.com/klassmaster/index.html)的购买。  
+显而易见地，我们的亚历山大莫索洛夫先生无法支付足够的[金圆券](https://en.wikipedia.org/wiki/United_States_dollar)以进行一个[泽里克斯类型大师](https://www.zelix.com/klassmaster/index.html)的购买。  
 于是阿来克斯先生选择使用[安卓混淆](https://github.com/Guardsquare/proguard)的近亲——[不是苹果混淆](https://www.yworks.com/products/yguard)。  
 
 远神采取了rename-only轻量级混淆，list of top 5 obf pattern：
@@ -82,4 +79,3 @@ write_in: 2026-12-09
 
 
 [^1]:溜溜梅连ZKM+JNIC+VMP也能裂，神了。一堆方块人黑客端受害。
-[^2]: 由于ZKM27被神秘人士开源，所以现在我们已经进入大混淆时代。
