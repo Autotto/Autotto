@@ -1,5 +1,5 @@
 ---
-time: 2024/4/15
+time: 2024-4-15
 write_in: 2026-12-09
 ---
 ## Crack The Starsector
@@ -24,11 +24,11 @@ write_in: 2026-12-09
 
 但显而易见地，当时身处2k24的笔者无法使用最新最热的[生成式预训练变形金刚聊天6.1太阳](https://chatgpt.com/)或者[深度求索4.1版本闪光](https://deepseek.com/)来对这个[罐子](https://en.wikipedia.org/wiki/Jar)进行一个操操操。
 
-<img src="img/meme/ccb/caobudao.jpg" />
+<img src="../img/meme/ccb/caobudao.jpg" />
 
 但是在这里还请各位读者选择[相信](https://www.cloudflare.com/learning/security/glossary/what-is-zero-trust/)Alexander Mosolov先生的[软件工程水平](https://baike.baidu.com/item/%E8%8D%89%E5%8F%B0%E7%8F%AD%E5%AD%90/4713080)。
 
-<img width=256 src="img/meme/willwin.jpg" />
+<img width=256 src="../img/meme/willwin.jpg" />
 
 
 因为笔者本人从神秘[开裂我](https://en.wikipedia.org/wiki/Crackme)网站下载下来的[无混sh1t c0de crackme](https://ctf-wiki.org/reverse/obfuscate/control-flow-flatten/)都比[A一串字母](https://www.anthropic.com/)先生对游戏[罐子](https://en.wikipedia.org/wiki/Jar)施加的[模糊](https://zh.wikipedia.org/%E4%BB%A3%E7%A0%81%E6%B7%B7%E6%B7%86)难以攻破TREE(3)倍。
@@ -49,7 +49,7 @@ write_in: 2026-12-09
 不幸地是，number 5成功的导致了2k24的笔者在尝试检查[包结构](https://www.louisvuitton.cn/zhs-cn/homepage)的时候引发了bandzip的惨死。
 但[好消息](https://zh.wikipedia.org/zh/%E6%B0%A2%E5%BC%B9)是——如果你直接将其[拖入](https://zh.wikipedia.org/wiki/%E6%8B%96%E8%BD%A6)recaf，那么这些东西对于你的[防护作用](https://zh.wikipedia.org/wiki/%E5%AE%89%E5%85%A8%E5%A5%97)和<span style="color:transparent">棍母</span>没有任何区别。
 
-<img width=192 src="img/meme/hack/deobf2.png" />
+<img width=192 src="../img/meme/hack/deobf2.png" />
 
 不过由于2k24的笔者[推理](https://baike.baidu.com/item/%E5%AF%BB%E6%80%9D/1569393)时并未使用Loop Transformer架构，所以在面对[一大坨狗屎命名的上下文](https://baike.baidu.com/item/%E5%9E%83%E5%9C%BE%E5%A1%AB%E5%9F%8B%E5%9C%BA/2327321)时成功的注意力涣散了。
 但[笔者](https://zh.wikipedia.org/wiki/%E9%82%93%E5%B0%8F%E5%B9%B3)其实在[很久以前](https://zh.wikipedia.org/wiki/%E6%94%B9%E9%9D%A9%E5%BC%80%E6%94%BE)就明白了一个道理——**造不如买，买不如租**。
@@ -66,7 +66,7 @@ write_in: 2026-12-09
 
 于是笔者火速使用[相同的思路](https://santi.huijiwiki.com/wiki/%E4%B8%89%E4%BD%93%E4%BA%BA)编写了一个[爪洼特工](https://en.wikipedia.org/wiki/Java_Agent_Development_Framework)制作了一个神秘的[ASM](https://zh.wikipedia.org/wiki/%E6%B1%87%E7%BC%96%E8%AF%AD%E8%A8%80)跨版本通杀。
 
-<img src="img/meme/art/obfsector.png" />
+<img src="../img/meme/art/obfsector.png" />
 
 全剧终。
 #### 后记

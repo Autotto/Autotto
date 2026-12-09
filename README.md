@@ -47,19 +47,19 @@ A Vibe Hacker.
   <tr>
     <td width="192"><img src="img/achievements/xss.png" alt="xss" width="192" height="192" /></td>
     <td><strong>Alpha﹢¹</strong></td>
-    <td>在Wikidot中发现一个XSS漏洞</td>
-    <td><a href="">阅读事件 ↗</a></td>
+    <td>Found a XSS Exploit in Wikidot Editor</td>
+    <td><a href="">Event</a></td>
   </tr>
    <tr>
     <td width="192"><img src="img/achievements/brbot.png" alt="brbot" width="192" height="192" /></td>
     <td><strong>Level -1</strong></td>
-    <td>意外侵入BR Bot</td>
-    <td><a href="event/brbot.md">阅读事件 ↗</a></td>
+    <td>Clip into the inside of BR Bot</td>
+    <td><a href="event/brbot.md">Event</a></td>
   </tr>
    <tr>
     <td width="192"><img src="img/achievements/cracksector.png" alt="cracksector" width="192" height="192" /></td>
     <td><strong>Cracksector</strong></td>
-    <td>Crack Me？</td>
-    <td><a href="event/cracksector.md">阅读事件 ↗</a></td>
+    <td>Crack Me?</td>
+    <td><a href="event/cracksector.md">Event (NEW)</a></td>
 
 </table>
