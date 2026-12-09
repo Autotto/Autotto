@@ -45,21 +45,21 @@ A Vibe Hacker.
 ## Achievement List
 <table>
   <tr>
-    <td width="192"><img src="img/achievements/xss.png" alt="Alpha+1" width="192" height="192" /></td>
+    <td width="192"><img src="img/achievements/xss.png" alt="xss" width="192" height="192" /></td>
     <td><strong>Alpha﹢¹</strong></td>
     <td>在Wikidot中发现一个XSS漏洞</td>
     <td><a href="">阅读事件 ↗</a></td>
   </tr>
    <tr>
-    <td width="192"><img src="img/achievements/brbot.png" alt="Alpha+1" width="192" height="192" /></td>
+    <td width="192"><img src="img/achievements/brbot.png" alt="brbot" width="192" height="192" /></td>
     <td><strong>Level -1</strong></td>
     <td>意外侵入BR Bot</td>
     <td><a href="event/brbot.md">阅读事件 ↗</a></td>
   </tr>
    <tr>
-    <td width="192"><img src="img/achievements/cracked.png" alt="Alpha+1" width="192" height="192" /></td>
+    <td width="192"><img src="img/achievements/cracksector.png" alt="cracksector" width="192" height="192" /></td>
     <td><strong>Cracksector</strong></td>
     <td>Crack Me？</td>
     <td><a href="event/cracksector.md">阅读事件 ↗</a></td>
-  </tr>
+
 </table>
