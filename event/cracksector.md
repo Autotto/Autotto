@@ -41,7 +41,7 @@ write_in: 2026-12-09
 4. JDK类型名。
 5. [一大坨雷霆长的由随机魔丸](https://ja.wikipedia.org/wiki/%E5%A4%9A%E7%B2%BE%E5%B7%A3%E7%97%87)组成的超长字符串能把你[视窗操作系统](https://zh.wikipedia.org/wiki/Windows)的[新类型文件系统](https://en.wikipedia.org/wiki/NTFS)吓的[钻进被窝偷偷哭泣](https://zh.wikipedia.org/wiki/%E5%B4%A9%E6%BA%83)。
 
->**人生自古谁无死？不幸地，bandizip已经逝世，因此无法继续与您互动，让我们永远缅怀它，，，  **
+> **人生自古谁无死？不幸地，bandizip已经逝世，因此无法继续与您互动，让我们永远缅怀它，，，**
 
 不幸地是，number 5成功的导致了2k24的笔者在尝试检查[包结构](https://www.louisvuitton.cn/zhs-cn/homepage)的时候引发了bandzip的惨死。  
 但[好消息](https://zh.wikipedia.org/zh/%E6%B0%A2%E5%BC%B9)是——如果你直接将其[拖入](https://zh.wikipedia.org/wiki/%E6%8B%96%E8%BD%A6)recaf，那么这些东西对于你的[防护作用](https://zh.wikipedia.org/wiki/%E5%AE%89%E5%85%A8%E5%A5%97)和<span style="color:transparent">棍母</span>没有任何区别。  
