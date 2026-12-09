@@ -65,7 +65,7 @@ A Vibe Hacker.
     <td>Clip into the inside of BR Bot</td>
     <td><a href="event/brbot.md">Event</a></td>
   </tr>
-            <picture><img src="/img/meme/hack/deobf2.png" align="right" width=64  alt="character"/></picture>
+            <picture ><img src="/img/meme/hack/deobf2.png" align="right" width=100%  alt="character" style="width: 8rem; height: 8rem;" /></picture>
    <tr>
     <td width="192"><img src="img/achievements/cracksector.png" alt="cracksector" width="192" height="192" /></td>
     <td><strong>Cracksector</strong></td>
